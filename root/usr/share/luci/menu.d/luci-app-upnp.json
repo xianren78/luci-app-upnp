@@ -1,6 +1,6 @@
 {
 	"admin/network/upnp": {
-		"title": "UPnP IGD & PCP/NAT-PMP",
+		"title": "UPnP",
 		"order": 62,
 		"action": {
 			"type": "view",
